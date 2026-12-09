@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOSMIN · revisión de tarjeta</title>
+<style>
+  :root { color-scheme: dark; font-family: Avenir Next, Avenir, sans-serif; }
+  body { margin: 0; background: #151718; color: #F3EEE3; }
+  main { max-width: 1280px; margin: auto; padding: 40px 24px 64px; }
+  h1 { color: #E4CB93; letter-spacing: .08em; font-size: 1.45rem; }
+  .note { border-left: 3px solid #C9A24B; background: #0B0C0D; padding: 14px 18px; line-height: 1.55; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 28px; margin-top: 30px; }
+  figure { margin: 0; } figcaption { color: #E4CB93; margin: 0 0 10px; font-weight: 600; }
+  object { display: block; width: 100%; background: #0B0C0D; box-shadow: 0 12px 36px #0008; }
+  .vertical { max-width: 380px; }
+  code { color: #C9A24B; }
+</style>
+</head>
+<body><main>
+  <h1>SOSMIN · revisión de tarjeta</h1>
+  <p class="note"><strong>Producción:</strong> corte 90 × 50 mm, sangrado 3 mm (lienzo 96 × 56 mm). PNG horizontal 4K: 4096 × 2389 px; referencia de imprenta: 1134 × 661 px a 300 ppp. Los SVG permanecen vectoriales: sin imágenes incrustadas, base64, filtros ni desenfoque.</p>
+  <section class="grid">
+    <figure><figcaption>Frente · horizontal</figcaption><object type="image/svg+xml" data="tarjeta-frente.svg">tarjeta-frente.svg</object></figure>
+    <figure><figcaption>Reverso · horizontal</figcaption><object type="image/svg+xml" data="tarjeta-reverso.svg">tarjeta-reverso.svg</object></figure>
+    <figure class="vertical"><figcaption>Variante de referencia · vertical</figcaption><object type="image/svg+xml" data="tarjeta-frente-vertical.svg">tarjeta-frente-vertical.svg</object></figure>
+  </section>
+  <p>Archivos de salida: <code>png/*-4k.png</code> y <code>png/*-300ppp.png</code>.</p>
+</main></body></html>

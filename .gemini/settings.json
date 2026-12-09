@@ -1,0 +1,38 @@
+{
+  "hooks": {
+    "BeforeTool": [
+      {
+        "matcher": "^run_shell_command$",
+        "hooks": [
+          {
+            "name": "impeccable-session",
+            "type": "command",
+            "command": "[ ! -f '/Users/alejandroemmanuelcalleromero/.gemini/skills/impeccable/scripts/impeccable' ] || '/Users/alejandroemmanuelcalleromero/.gemini/skills/impeccable/scripts/impeccable' hook",
+            "timeout": 5000
+          }
+        ]
+      },
+      {
+        "matcher": "read_file|list_directory",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/alejandroemmanuelcalleromero/.local/bin/graphify hook-guard gemini"
+          }
+        ]
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "name": "impeccable-completion",
+            "type": "command",
+            "command": "[ ! -f '/Users/alejandroemmanuelcalleromero/.gemini/skills/impeccable/scripts/impeccable' ] || '/Users/alejandroemmanuelcalleromero/.gemini/skills/impeccable/scripts/impeccable' hook",
+            "timeout": 30000
+          }
+        ]
+      }
+    ]
+  }
+}

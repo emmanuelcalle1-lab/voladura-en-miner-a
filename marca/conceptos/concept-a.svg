@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Banqueo: S terrazada</title>
+  <path fill="#111111" fill-rule="nonzero" d="M 40.00,40.00 L 194.00,40.00 L 216.00,62.00 L 216.00,78.00 L 40.00,78.00 Z M 40.00,176.00 L 40.00,194.00 L 62.00,216.00 L 216.00,216.00 L 216.00,176.00 Z"/>
+  <path fill="#111111" fill-rule="nonzero" d="M 40.00,78.00 L 108.00,78.00 L 108.00,108.00 L 40.00,108.00 Z M 148.00,146.00 L 216.00,146.00 L 216.00,176.00 L 148.00,176.00 Z"/>
+  <path fill="#111111" fill-rule="nonzero" d="M 40.00,108.00 L 216.00,108.00 L 216.00,146.00 L 40.00,146.00 Z"/>
+</svg>

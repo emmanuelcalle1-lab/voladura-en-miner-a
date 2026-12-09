@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Testigo: disco cortado</title>
+  <path fill="#1E3A5F" fill-rule="nonzero" d="M 49.82,92.10 A 92.0 92.0 0 1 0 208.57,183.75 Z M 47.43,72.25 A 92.0 92.0 0 1 1 206.18,163.90 Z"/>
+  <path fill="#E89422" fill-rule="nonzero" d="M 72.84,91.54 L 187.16,157.54 L 183.16,164.46 L 68.84,98.46 Z"/>
+</svg>

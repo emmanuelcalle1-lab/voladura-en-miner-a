@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Traza: vibracion que decae</title>
+  <path fill="#111111" fill-rule="nonzero" d="M 40.00,188.00 L 216.00,188.00 L 216.00,206.00 L 40.00,206.00 Z"/>
+  <path fill="#111111" fill-rule="nonzero" d="M 40.00,50.00 L 72.00,50.00 L 72.00,188.00 L 40.00,188.00 Z M 88.00,86.00 L 120.00,86.00 L 120.00,188.00 L 88.00,188.00 Z M 136.00,114.00 L 168.00,114.00 L 168.00,188.00 L 136.00,188.00 Z"/>
+  <path fill="#111111" fill-rule="nonzero" d="M 184.00,134.00 L 216.00,134.00 L 216.00,188.00 L 184.00,188.00 Z"/>
+</svg>

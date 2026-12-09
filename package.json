@@ -1,0 +1,11 @@
+{
+  "name": "sosmin-voladura",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SOSMIN Voladura Pro — predicción económica de voladura subterránea",
+  "scripts": {
+    "test": "node --test test/",
+    "test:nube": "node --test test-nube/"
+  }
+}
